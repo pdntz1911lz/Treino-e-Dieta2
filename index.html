@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minha Dieta & Treino 💪</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<header>💪 Minha Dieta & Treino</header>
+<div class="container">
+
+  <div id="login-section">
+    <h2><i class="fa fa-user"></i> Login / Cadastro</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Senha">
+    <button onclick="login()"><i class="fa fa-right-to-bracket"></i> Entrar</button>
+    <button onclick="signup()"><i class="fa fa-user-plus"></i> Cadastrar</button>
+    <p id="login-msg"></p>
+  </div>
+
+  <div id="main-content">
+    <h2><i class="fa fa-smile"></i> Bem-vindo, <span id="user-display"></span>!</h2>
+    <button onclick="logout()"><i class="fa fa-arrow-right-from-bracket"></i> Sair</button>
+
+    <h2><i class="fa fa-utensils"></i> Dietas 🍽</h2>
+    <div class="progress-bar"><div id="diet-progress" class="progress-fill"></div></div>
+    <div id="diet-section"></div>
+
+    <h2><i class="fa fa-dumbbell"></i> Treinos 🏋️</h2>
+    <div class="progress-bar"><div id="workout-progress" class="progress-fill"></div></div>
+    <div id="workout-section"></div>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
